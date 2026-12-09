@@ -261,7 +261,7 @@ func (s *Session) RemoteAddr() net.Addr {
 }
 
 // WebsocketConnection returns the underlying websocket connection.
-// This can be used to e.g. set/read additional websocket options or to write sychronous messages.
+// This can be used to e.g. set/read additional websocket options or to write synchronous messages.
 func (s *Session) WebsocketConnection() *websocket.Conn {
 	return s.conn
 }
